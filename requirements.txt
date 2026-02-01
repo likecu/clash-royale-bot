@@ -1,0 +1,7 @@
+pyobjc-framework-Quartz
+pyautogui
+opencv-python
+numpy
+pillow
+roboflow
+ultralytics
